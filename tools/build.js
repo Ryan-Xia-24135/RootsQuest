@@ -20,7 +20,7 @@ const DIST = path.join(ROOT, 'dist');
 const CHECK_ONLY = process.argv.includes('--check');
 
 // page file -> id used by the menu to mark the current page
-const CURRENT = { 'index': 'home', 'why-it-matters': 'why', 'curriculum': 'curriculum', 'about': 'about' };
+const CURRENT = { 'index': 'home', 'why-it-matters': 'why', 'curriculum': 'curriculum', 'about': 'about', 'blog': 'blog' };
 
 const problems = [];
 const fail = (msg) => problems.push(msg);
@@ -102,10 +102,59 @@ function render(template, page, where) {
   });
 }
 
+// ---------------------------------------------------------------- photo galleries and blog posts
+// Every picture in assets/gallery/<name>/ becomes a tile; the file name is its caption.
+function photoCaption(file) {
+  const base = file.replace(/\.[^.]+$/, '');
+  if (/^(img|dsc|pxl|screenshot|photo)[ _-]?\d/i.test(base) || /^[\d _-]+$/.test(base)) return '';   // camera names are not captions
+  return base.replace(/[-_]+/g, ' ').trim();
+}
+const imageUrl = (folder, file) => `assets/gallery/${folder}/${encodeURIComponent(file)}`;
+
+function gallery(folder) {
+  const dir = path.join(ROOT, 'assets/gallery', folder);
+  const files = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => !f.startsWith('.')).sort();
+  const tiles = files.map((f) => {
+    if (!/\.(jpe?g|png|webp|gif)$/i.test(f)) { fail(`assets/gallery/${folder}/${f}: use a .jpg, .png, .webp or .gif picture`); return ''; }
+    const cap = photoCaption(f);
+    return `<figure class="shot"><img src="${imageUrl(folder, f)}" alt="${escAttr(cap)}" loading="lazy" />${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
+  });
+  used.add('shared.gallery.empty');
+  const empty = `<div class="shot shot--empty"><span>${esc(content['shared.gallery.empty'] || '')}</span></div>`;
+  return `<div class="shots">${tiles.length ? tiles.join('') : empty.repeat(3)}</div>`;
+}
+
+// Each posts/*.txt file is one post: title, date (YYYY-MM-DD), a blank line, then paragraphs.
+function blog() {
+  const dir = path.join(ROOT, 'posts');
+  const files = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => f.endsWith('.txt') && !f.startsWith('_'));
+  const posts = files.map((f) => {
+    const blocks = fs.readFileSync(path.join(dir, f), 'utf8').replace(/\r/g, '').trim().split(/\n\s*\n/);
+    const [title, date] = (blocks.shift() || '').split('\n').map((x) => x.trim());
+    const when = new Date(`${date}T00:00:00Z`);
+    if (!title || !/^\d{4}-\d{2}-\d{2}$/.test(date || '') || Number.isNaN(when.getTime())) fail(`posts/${f}: line 1 is the title, line 2 is the date like 2027-02-14`);
+    const body = blocks.map((b) => {
+      const photo = b.trim().match(/^photo:\s*(.+)$/i);
+      if (!photo) return `<p>${renderText(b.trim(), `posts/${f}`)}</p>`;
+      const file = photo[1].trim();
+      if (!fs.existsSync(path.join(ROOT, 'assets/gallery/blog', file))) { fail(`posts/${f}: there is no picture assets/gallery/blog/${file}`); return ''; }
+      return `<img src="${imageUrl('blog', file)}" alt="" loading="lazy" />`;
+    }).join('');
+    return { title, date: date || '', when, body };
+  }).sort((a, b) => b.date.localeCompare(a.date));
+  used.add('blog.list.empty');
+  if (!posts.length) return `<article class="post"><p>${esc(content['blog.list.empty'] || '')}</p></article>`;
+  if (problems.length) return '';
+  const fmt = new Intl.DateTimeFormat('en-CA', { dateStyle: 'long', timeZone: 'UTC' });
+  return posts.map((p) => `<article class="post"><time datetime="${p.date}">${fmt.format(p.when)}</time><h2 class="h3">${esc(p.title)}</h2>${p.body}</article>`).join('');
+}
+
 const pages = {};
 for (const f of fs.readdirSync(path.join(ROOT, 'src/pages')).filter((x) => x.endsWith('.html'))) {
   const name = f.replace(/\.html$/, '');
-  pages[name] = render(fs.readFileSync(path.join(ROOT, 'src/pages', f), 'utf8'), name, `${f}`);
+  pages[name] = render(fs.readFileSync(path.join(ROOT, 'src/pages', f), 'utf8'), name, `${f}`)
+    .replace(/\{\{gallery:([a-z-]+)\}\}/g, (_, folder) => gallery(folder))
+    .replace(/\{\{blog:posts\}\}/g, () => blog());
 }
 
 // text in content.txt that no page uses (a typo'd key would show up here)

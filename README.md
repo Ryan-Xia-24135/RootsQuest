@@ -14,6 +14,26 @@ and update everywhere. The file explains the few formatting rules at the top.
 If a line is broken (a deleted line, a missing colon, a typo before the colon), the build **stops with a
 message naming the line** and the live site stays exactly as it was.
 
+## Adding photos
+
+Put pictures (`.jpg`, `.png`, `.webp` or `.gif`) in one of these folders. They appear automatically.
+
+| Folder | Where it shows |
+|---|---|
+| `assets/gallery/classes/` | home page, "Inside ROOTS Quest" |
+| `assets/gallery/student-work/` | curriculum page, "What students have made" |
+
+The file name becomes the caption (`first-prototype.jpg` shows "first prototype"). Camera names such as `IMG_1234.jpg` get no caption.
+
+Before adding a photo: get written parent permission, keep student names out of file names, and remove location data
+(on a Mac, open it in Preview, Tools > Show Inspector > GPS > Remove Location Info). Resize large photos to about 1600 pixels wide.
+
+## Writing a blog post
+
+Copy `posts/_example.txt` to a new file in `posts/` whose name does not start with `_`, such as `posts/first-class.txt`.
+Line 1 is the title and line 2 the date. To add a picture, put it in `assets/gallery/blog/` and write
+`Photo: the-file-name.jpg` on its own paragraph. Newest posts show first.
+
 ## How it fits together
 
 | Folder / file | What it is | Touch it? |

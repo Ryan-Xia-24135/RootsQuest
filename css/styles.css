@@ -646,6 +646,7 @@ html.lenis, html.lenis body { height: auto; }
 .process::before { content: ""; position: absolute; left: 12.5%; right: 12.5%; top: 11px; height: 2px; background: rgba(255, 255, 255, 0.14); }
 .process__line { position: absolute; left: 12.5%; right: 12.5%; top: 11px; height: 2px; background: linear-gradient(90deg, var(--gold), var(--gold-bright)); transform-origin: 0 50%; transform: scaleX(0); }
 .process li { position: relative; padding: 0 4px; text-align: center; }
+@media (min-width: 761px) { .process::before, .process__line { display: none; } }
 .process__dot { position: relative; z-index: 1; display: block; width: 24px; height: 24px; margin: 0 auto; border-radius: 50%; background: #0d1a14; border: 2px solid rgba(255, 255, 255, 0.28); transition: background-color 0.4s, border-color 0.4s, box-shadow 0.4s, transform 0.5s var(--ease); }
 .process li.is-on .process__dot { background: var(--gold-bright); border-color: var(--gold-bright); box-shadow: 0 0 0 7px var(--gold-edge); transform: scale(1.15); }
 .process__wk { display: block; margin-top: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,.82); }

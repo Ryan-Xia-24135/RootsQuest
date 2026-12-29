@@ -121,6 +121,13 @@
     </div>
 
     <div class="field">
+      <label for="guardianEmail">{{register.main.g_email}}<span class="req" aria-hidden="true">*</span></label>
+      <span class="hint">{{register.main.g_hint}}</span>
+      <input class="input" id="guardianEmail" name="Guardian email" type="email" placeholder="{{register.main.placeholder5}}" required />
+      <p class="error">{{register.main.g_err}}</p>
+    </div>
+
+    <div class="field">
       <fieldset>
         <legend>{{register.main.t4}}<span class="req" aria-hidden="true">*</span></legend>
         <div class="pills" id="gradePills">
@@ -233,6 +240,7 @@
     if (!val("studentFirst") || !val("studentLast")) bad.push(invalid(fieldOf("studentFirst")));
     if (mode === "course" && (!val("guardianFirst") || !val("guardianLast"))) bad.push(invalid(fieldOf("guardianFirst")));
     if (!/^\S+@\S+\.\S+$/.test(val("email"))) bad.push(invalid(fieldOf("email")));
+    if (!/^\S+@\S+\.\S+$/.test(val("guardianEmail"))) bad.push(invalid(fieldOf("guardianEmail")));
     if (!gradeInput.value) bad.push(invalid(fieldOf("grade")));
     if (!availInput.value) bad.push(invalid(fieldOf("avail")));
     else if (availInput.value === "No" && !val("altTime")) bad.push(invalid(fieldOf("altTime")));

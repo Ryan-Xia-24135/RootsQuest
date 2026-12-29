@@ -49,6 +49,7 @@
   <div class="nav__group"><a class="nav__page" href="index.html">{{curriculum.page.a1}}</a><div class="nav__subs"><a href="index.html#what">{{curriculum.page.a2}}</a><a href="index.html#learn">{{curriculum.page.a3}}</a><a href="index.html#commitment">{{curriculum.page.a4}}</a><a href="index.html#why">{{curriculum.page.a5}}</a><a href="index.html#who">{{curriculum.page.a6}}</a><a href="index.html#join">{{curriculum.page.a7}}</a></div></div>
   <div class="nav__group"><a class="nav__page" href="why-it-matters.html">{{curriculum.page.a8}}</a><div class="nav__subs"><a href="why-it-matters.html#problem">{{curriculum.page.a9}}</a><a href="why-it-matters.html#beyond-ecology">{{curriculum.page.a10}}</a><a href="why-it-matters.html#beyond-skills">{{curriculum.page.a11}}</a><a href="why-it-matters.html#industry">{{curriculum.page.a12}}</a></div></div>
   <div class="nav__group"><a class="nav__page is-active" href="curriculum.html">{{curriculum.page.a13}}</a><div class="nav__subs"><a href="curriculum.html#skills">{{curriculum.page.a14}}</a><a href="curriculum.html#faq">{{curriculum.page.a15}}</a><a href="curriculum.html#weeks">{{curriculum.page.a16}}</a><a href="curriculum.html#projects">{{curriculum.page.a17}}</a><a href="curriculum.html#join-curriculum">{{curriculum.page.a18}}</a></div></div>
+  <div class="nav__group"><a class="nav__page" href="blog.html">{{shared.nav.blog}}</a></div>
   <div class="nav__group"><a class="nav__page" href="about.html">{{curriculum.page.a19}}</a><div class="nav__subs"><a href="about.html#story">{{curriculum.page.a20}}</a><a href="about.html#team">{{curriculum.page.a21}}</a><a href="about.html#roots">{{curriculum.page.a22}}</a><a href="about.html#contact">{{curriculum.page.a23}}</a></div></div>
 </div>
 
@@ -59,7 +60,7 @@
     <span class="eyebrow">{{curriculum.top.span1}}</span>
     <h1 class="display page-hero__title">{{curriculum.top.h11}}</h1>
     <p class="lede">{{curriculum.top.p1}}</p>
-    <ul class="hero__facts" aria-label="About the pilot" style="list-style:none;padding:0"><li><span>{{curriculum.top.span2}}</span></li><li><span>{{curriculum.top.span3}}</span></li><li><span>{{curriculum.top.span4}}</span></li></ul>
+    <ul class="hero__facts" aria-label="About the course" style="list-style:none;padding:0"><li><span>{{curriculum.top.span2}}</span></li><li><span>{{curriculum.top.span3}}</span></li><li><span>{{curriculum.top.span4}}</span></li></ul>
   </div>
 </section>
 <section class="section t-fern" id="weeks">
@@ -67,28 +68,52 @@
     <div class="section-head"><span class="rule"></span><span class="eyebrow">{{curriculum.weeks.span1}}</span><h2 class="h2">{{curriculum.weeks.h21}}</h2><p class="lede">{{curriculum.weeks.p1}}</p></div>
     <div class="weeks-grid">
       <article class="week-card spot reveal" style="--d:0.00s">
-        <span class="week-card__n">{{curriculum.weeks.span2}}</span>
-        <h3 class="h3">{{curriculum.weeks.h31}}</h3>
-        <p class="week-card__lede">{{curriculum.weeks.p2}}</p>
-        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.dt1}}</dt><dd>{{curriculum.weeks.t1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.dt2}}</dt><dd>{{curriculum.weeks.dd1}}</dd></div><div><dt>{{curriculum.weeks.dt3}}</dt><dd>{{curriculum.weeks.dd2}}</dd></div></dl>
+        <span class="week-card__n">{{curriculum.weeks.w1_label}}</span>
+        <h3 class="h3">{{curriculum.weeks.w1_title}}</h3>
+        <p class="week-card__lede">{{curriculum.weeks.w1_intro}}</p>
+        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.w1_head1}}</dt><dd>{{curriculum.weeks.w1_text1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.w1_head2}}</dt><dd>{{curriculum.weeks.w1_text2}}</dd></div><div><dt>{{curriculum.weeks.w1_head3}}</dt><dd>{{curriculum.weeks.w1_text3}}</dd></div></dl>
       </article>
       <article class="week-card spot reveal" style="--d:0.06s">
-        <span class="week-card__n">{{curriculum.weeks.span3}}</span>
-        <h3 class="h3">{{curriculum.weeks.h32}}</h3>
-        <p class="week-card__lede">{{curriculum.weeks.p3}}</p>
-        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.dt4}}</dt><dd>{{curriculum.weeks.t2}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.dt5}}</dt><dd>{{curriculum.weeks.dd3}}</dd></div><div><dt>{{curriculum.weeks.dt6}}</dt><dd>{{curriculum.weeks.dd4}}</dd></div></dl>
+        <span class="week-card__n">{{curriculum.weeks.w2_label}}</span>
+        <h3 class="h3">{{curriculum.weeks.w2_title}}</h3>
+        <p class="week-card__lede">{{curriculum.weeks.w2_intro}}</p>
+        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.w2_head1}}</dt><dd>{{curriculum.weeks.w2_text1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.w2_head2}}</dt><dd>{{curriculum.weeks.w2_text2}}</dd></div><div><dt>{{curriculum.weeks.w2_head3}}</dt><dd>{{curriculum.weeks.w2_text3}}</dd></div></dl>
       </article>
-      <article class="week-card spot reveal" style="--d:0.12s">
-        <span class="week-card__n">{{curriculum.weeks.span4}}</span>
-        <h3 class="h3">{{curriculum.weeks.h33}}</h3>
-        <p class="week-card__lede">{{curriculum.weeks.p4}}</p>
-        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.dt7}}</dt><dd>{{curriculum.weeks.t3}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.dt8}}</dt><dd>{{curriculum.weeks.dd5}}</dd></div><div><dt>{{curriculum.weeks.dt9}}</dt><dd>{{curriculum.weeks.dd6}}</dd></div></dl>
+      <article class="week-card spot reveal" style="--d:0.00s">
+        <span class="week-card__n">{{curriculum.weeks.w3_label}}</span>
+        <h3 class="h3">{{curriculum.weeks.w3_title}}</h3>
+        <p class="week-card__lede">{{curriculum.weeks.w3_intro}}</p>
+        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.w3_head1}}</dt><dd>{{curriculum.weeks.w3_text1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.w3_head2}}</dt><dd>{{curriculum.weeks.w3_text2}}</dd></div><div><dt>{{curriculum.weeks.w3_head3}}</dt><dd>{{curriculum.weeks.w3_text3}}</dd></div></dl>
       </article>
-      <article class="week-card spot reveal" style="--d:0.18s">
-        <span class="week-card__n">{{curriculum.weeks.span5}}</span>
-        <h3 class="h3">{{curriculum.weeks.h34}}</h3>
-        <p class="week-card__lede">{{curriculum.weeks.p5}}</p>
-        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.dt10}}</dt><dd>{{curriculum.weeks.t4}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.dt11}}</dt><dd>{{curriculum.weeks.dd7}}</dd></div><div><dt>{{curriculum.weeks.dt12}}</dt><dd>{{curriculum.weeks.dd8}}</dd></div></dl>
+      <article class="week-card spot reveal" style="--d:0.06s">
+        <span class="week-card__n">{{curriculum.weeks.w4_label}}</span>
+        <h3 class="h3">{{curriculum.weeks.w4_title}}</h3>
+        <p class="week-card__lede">{{curriculum.weeks.w4_intro}}</p>
+        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.w4_head1}}</dt><dd>{{curriculum.weeks.w4_text1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.w4_head2}}</dt><dd>{{curriculum.weeks.w4_text2}}</dd></div><div><dt>{{curriculum.weeks.w4_head3}}</dt><dd>{{curriculum.weeks.w4_text3}}</dd></div></dl>
+      </article>
+      <article class="week-card spot reveal" style="--d:0.00s">
+        <span class="week-card__n">{{curriculum.weeks.w5_label}}</span>
+        <h3 class="h3">{{curriculum.weeks.w5_title}}</h3>
+        <p class="week-card__lede">{{curriculum.weeks.w5_intro}}</p>
+        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.w5_head1}}</dt><dd>{{curriculum.weeks.w5_text1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.w5_head2}}</dt><dd>{{curriculum.weeks.w5_text2}}</dd></div><div><dt>{{curriculum.weeks.w5_head3}}</dt><dd>{{curriculum.weeks.w5_text3}}</dd></div></dl>
+      </article>
+      <article class="week-card spot reveal" style="--d:0.06s">
+        <span class="week-card__n">{{curriculum.weeks.w6_label}}</span>
+        <h3 class="h3">{{curriculum.weeks.w6_title}}</h3>
+        <p class="week-card__lede">{{curriculum.weeks.w6_intro}}</p>
+        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.w6_head1}}</dt><dd>{{curriculum.weeks.w6_text1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.w6_head2}}</dt><dd>{{curriculum.weeks.w6_text2}}</dd></div><div><dt>{{curriculum.weeks.w6_head3}}</dt><dd>{{curriculum.weeks.w6_text3}}</dd></div></dl>
+      </article>
+      <article class="week-card spot reveal" style="--d:0.00s">
+        <span class="week-card__n">{{curriculum.weeks.w7_label}}</span>
+        <h3 class="h3">{{curriculum.weeks.w7_title}}</h3>
+        <p class="week-card__lede">{{curriculum.weeks.w7_intro}}</p>
+        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.w7_head1}}</dt><dd>{{curriculum.weeks.w7_text1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.w7_head2}}</dt><dd>{{curriculum.weeks.w7_text2}}</dd></div><div><dt>{{curriculum.weeks.w7_head3}}</dt><dd>{{curriculum.weeks.w7_text3}}</dd></div></dl>
+      </article>
+      <article class="week-card spot reveal" style="--d:0.06s">
+        <span class="week-card__n">{{curriculum.weeks.w8_label}}</span>
+        <h3 class="h3">{{curriculum.weeks.w8_title}}</h3>
+        <p class="week-card__lede">{{curriculum.weeks.w8_intro}}</p>
+        <dl class="week-card__rows"><div><dt>{{curriculum.weeks.w8_head1}}</dt><dd>{{curriculum.weeks.w8_text1}} <!-- VERIFY --></dd></div><div><dt>{{curriculum.weeks.w8_head2}}</dt><dd>{{curriculum.weeks.w8_text2}}</dd></div><div><dt>{{curriculum.weeks.w8_head3}}</dt><dd>{{curriculum.weeks.w8_text3}}</dd></div></dl>
       </article>
     </div>
   </div>
@@ -156,6 +181,12 @@
         </article>
       </div>
     </div>
+  </div>
+</section>
+<section class="section t-fern" id="student-work">
+  <div class="wrap stack">
+    <div class="section-head"><span class="rule"></span><span class="eyebrow">{{curriculum.work.span1}}</span><h2 class="h2">{{curriculum.work.h21}}</h2><p class="lede">{{curriculum.work.p1}}</p></div>
+    {{gallery:student-work}}
   </div>
 </section>
 <section class="section t-fern" id="faq">

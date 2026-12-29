@@ -631,3 +631,18 @@ body.register .done__check { background: #111; color: #fff; box-shadow: none; }
 body.register a { color: #111; text-decoration-color: rgba(0,0,0,.45); }
 body.register a.btn { color: #fff; }
 body.register .reg-nav__brand, body.register .reg-nav__back { text-decoration: none; }
+
+/* ---------- Photo galleries and blog ---------- */
+.home-page #classes, #classes { --photo: url("../assets/dz-student-writing-green.png"); }
+.curriculum-page #student-work { --photo: url("../assets/dz-course-systems-map-lake.png"); order: 4; }
+.blog-page #top { --photo: url("../assets/dz-spider-web-bark.png"); }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: clamp(12px, 1.8vw, 24px); }
+.shot { margin: 0; overflow: hidden; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,.12); background: var(--c2); }
+.shot img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.shot figcaption { padding: 12px 16px; font-size: 14px; line-height: 1.4; }
+.shot--empty { display: grid; place-items: center; aspect-ratio: 4 / 3; border: 1px dashed rgba(255,255,255,.4); font-size: 14px; opacity: .8; }
+.posts { max-width: 820px; }
+.post { padding: clamp(20px, 3vw, 40px); border-radius: var(--radius-sm); background: var(--c2); border: 1px solid rgba(255,255,255,.09); }
+.post time { display: block; margin-bottom: 8px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.post p { margin-top: 14px; font-size: 17px; line-height: 1.65; }
+.post img { display: block; width: 100%; height: auto; margin-top: 18px; border-radius: 12px; }
