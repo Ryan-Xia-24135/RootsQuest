@@ -11,6 +11,7 @@ RAMPS = {   # dark -> light, five tones per colour
   'lake': ['#050d16', '#0e2a44', '#1f5a87', '#6aa3c9', '#d6ebf7'],
   'green': ['#04100a', '#0e3023', '#1f6b4c', '#7fbf9c', '#dff3e6'],
   'bark': ['#0f0803', '#35200f', '#7a4a26', '#c28a58', '#f1dcc3'],
+  'rose': ['#12070d', '#2a1520', '#6b3850', '#b9768f', '#f2dce5'],
 }
 JOBS = [  # (source photo, ramp)
   ('about-project-photo.jpg', 'lake'), ('about-project-photo.jpg', 'bark'),
@@ -19,6 +20,7 @@ JOBS = [  # (source photo, ramp)
   ('course-systems-map.jpg', 'lake'), ('course-lofi-prototype.jpg', 'green'),
   ('about-forest-photo.jpg', 'green'), ('about-forest-photo.jpg', 'bark'),
   ('pinecones.jpg', 'green'), ('pinecones.jpg', 'bark'), ('spider-web.jpg', 'bark'),
+  ('student-writing.jpg', 'lake'), ('course-systems-map.jpg', 'green'), ('home-05.png', 'rose'),
 ]
 
 def bayer(n):

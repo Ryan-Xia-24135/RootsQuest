@@ -491,7 +491,7 @@ body.register .field label, body.register .field legend { font-size: 16px; }
 #commitment { --photo: url("../assets/dz-about-project-photo-lake.png"); }
 #why { --photo: url("../assets/home-03.png"); }
 #who { --photo: url("../assets/dz-student-writing-bark.png"); }
-#join { --photo: url("../assets/home-05.png"); }
+#join { --photo: url("../assets/dz-home-05-rose.png"); }
 .why-page #top { --photo: url("../assets/home-04.png"); }
 .why-page #problem { --photo: url("../assets/dz-card-singapore-image-lake.png"); }
 .why-page #beyond-ecology { --photo: url("../assets/dz-card-microsoft-image-lake.png"); }
@@ -502,12 +502,12 @@ body.register .field label, body.register .field legend { font-size: 16px; }
 .curriculum-page #skills { --photo: url("../assets/dz-about-forest-photo-green.png"); }
 .curriculum-page #projects { --photo: url("../assets/dz-pinecones-green.png"); }
 .curriculum-page #faq { --photo: url("../assets/dz-student-writing-green.png"); }
-.curriculum-page #join-curriculum { --photo: url("../assets/home-05.png"); }
+.curriculum-page #join-curriculum { --photo: url("../assets/dz-home-05-rose.png"); }
 .about-page #top { --photo: url("../assets/dz-spider-web-bark.png"); }
 .about-page #story { --photo: url("../assets/dz-about-project-photo-bark.png"); }
 .about-page #roots { --photo: url("../assets/dz-about-forest-photo-bark.png"); }
 .about-page #team { --photo: url("../assets/dz-pinecones-bark.png"); }
-.about-page #contact { --photo: url("../assets/home-05.png"); }
+.about-page #contact { --photo: url("../assets/dz-home-05-rose.png"); }
 .privacy-page #top { --photo: url("../assets/home-01.png"); }
 .privacy-page #policy { --photo: url("../assets/home-01.png"); }
 
@@ -633,8 +633,8 @@ body.register a.btn { color: #fff; }
 body.register .reg-nav__brand, body.register .reg-nav__back { text-decoration: none; }
 
 /* ---------- Photo galleries and blog ---------- */
-.home-page #classes, #classes { --photo: url("../assets/dz-student-writing-green.png"); }
-.curriculum-page #student-work { --photo: url("../assets/dz-course-systems-map-lake.png"); order: 4; }
+#classes { --photo: url("../assets/dz-student-writing-lake.png"); }
+.curriculum-page #student-work { --photo: url("../assets/dz-course-systems-map-green.png"); order: 4; }
 .blog-page #top { --photo: url("../assets/dz-spider-web-bark.png"); }
 .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: clamp(12px, 1.8vw, 24px); }
 .shot { margin: 0; overflow: hidden; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,.12); background: var(--c2); }
