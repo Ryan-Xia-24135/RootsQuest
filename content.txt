@@ -68,7 +68,7 @@ shared.footer.span4: Eight-week project · Starts {start_date}
 
 # ================================ PAGE: home ================================
 # --- home / head ---
-home.head.title1: ROOTS Quest — Engineering for an impact, a free 8-week project for Grades 5–8
+home.head.title1: ROOTS Quest — Robotics and engineering for an impact, a free 8-week project for Grades 5–8
 home.head.description: A free, youth-led 8-week project for Grades 5⁠–⁠8 in the Calgary area. Every student leaves with their own problem idea and solution. Live on Zoom, 60 minutes a week. No experience needed.
 home.head.social-title: ROOTS Quest
 # --- home / page ---
@@ -98,20 +98,20 @@ home.page.a23: Contact
 # --- home / top ---
 home.top.span1: Free · Grades 5–⁠8 · Live on Zoom · Sundays, {class_time}
 home.top.h11: ROOTS Quest
-home.top.p1: A full 8-week project in engineering for an impact. Students study how engineers leave people and places better, then leave with their own personal problem idea and solution.
+home.top.p1: A full 8-week project in robotics and engineering for an impact. Students explore how engineers leave people and places better, then leave with their own personal problem idea and solution.
 home.top.a1: Join ROOTS Quest
 home.top.a2: See what our students learn
-home.top.span2: 5 to 6 students
+home.top.span2: Up to 15 students
 home.top.span3: Eight weeks, 60 minutes a week
 home.top.span4: No engineering or science experience needed
 home.top.span5: Live on Zoom · Starts {start_date}
 # --- home / what ---
 home.what.span1: What is ROOTS Quest?
-home.what.h21: A full 8-week project in engineering for an impact for students in Grades 5-8
-home.what.p1: ROOTS Quest is a free, youth-led, 8-week project for students in Grades 5⁠–⁠8. Each week explores a different type of engineering through a case study, and every student leaves with their own personal problem idea and solution.
+home.what.h21: A full 8-week project in robotics and engineering for students in Grades 5-8
+home.what.p1: ROOTS Quest is a free, youth-led, 8-week project for students in Grades 5⁠–⁠8. The first six weeks explore robotics and major engineering fields through case studies, and every student leaves with their own personal problem idea and solution.
 home.what.span2: What
-home.what.h31: Engineering for an impact
-home.what.p2: Eight types of engineering, one case study each week, and one project of your own
+home.what.h31: Robotics and engineering for an impact
+home.what.p2: Robotics, civil, biomedical, aerospace, mechanical, electrical and software engineering, then a project of your own
 home.what.span3: Where
 home.what.h32: Live on Zoom
 home.what.p3: Join from home with a computer with class activities being done digitally. Based in the Calgary area, Alberta.
@@ -146,35 +146,35 @@ home.learn.li5: Learning from nature: copy a strategy, not just a shape
 home.learn.li6: Who is this for? Who might be left out?
 home.learn.span4: Skills · 03
 home.learn.h33: Case studies, then your own project
-home.learn.p4: **How we teach it.** Each week brings a new type of engineering and a real case study. Students then use what they learned to take their own project one step further.
+home.learn.p4: **How we teach it.** Each of the first six weeks brings a new type of engineering and a real case study. The last two weeks are for testing and sharing each student’s own project.
 home.learn.li7: What does it do? How does it work?
 home.learn.li8: Who does it help? What is the trade-off?
 home.learn.li9: Using AI responsibly: ask, check, say
 home.learn.h34: How the eight weeks connect
 home.learn.w1_label: Week 1
 home.learn.w1_title: Notice
-home.learn.w1_text: Human factors engineering. What bothers people around me?
+home.learn.w1_text: Robotics engineering. What bothers people around me?
 home.learn.w2_label: Week 2
 home.learn.w2_title: Map
-home.learn.w2_text: Environmental engineering. What is this problem connected to?
+home.learn.w2_text: Civil engineering. What is this problem connected to?
 home.learn.w3_label: Week 3
 home.learn.w3_title: Listen
-home.learn.w3_text: Civil engineering. Who is affected, and what do they need?
+home.learn.w3_text: Biomedical engineering. Who is affected, and what do they need?
 home.learn.w4_label: Week 4
 home.learn.w4_title: Define
-home.learn.w4_text: Biomedical engineering. What exactly must a solution do?
+home.learn.w4_text: Aerospace engineering. What exactly must a solution do?
 home.learn.w5_label: Week 5
 home.learn.w5_title: Imagine
-home.learn.w5_text: Transportation engineering. How many ways could we solve it?
+home.learn.w5_text: Mechanical engineering. How many ways could we solve it?
 home.learn.w6_label: Week 6
 home.learn.w6_title: Build
-home.learn.w6_text: Aerospace engineering. What is the quickest way to try it?
+home.learn.w6_text: Electrical and software engineering. What is the quickest way to try it?
 home.learn.w7_label: Week 7
 home.learn.w7_title: Test
-home.learn.w7_text: Structural engineering. What breaks, and who might it harm?
+home.learn.w7_text: What breaks, and who might it harm?
 home.learn.w8_label: Week 8
 home.learn.w8_title: Share
-home.learn.w8_text: Electrical engineering. Why does it matter?
+home.learn.w8_text: Why does it matter? Share it with families.
 home.learn.p9: Every student leaves with:
 home.learn.li10: Their own problem idea
 home.learn.li11: A solution they designed
@@ -183,7 +183,7 @@ home.learn.li13: Two-minute pitch
 home.learn.t1: See what students make
 # --- home / commitment ---
 home.commitment.span1: Time and group size
-home.commitment.h21: Eight weeks, small group, real attention
+home.commitment.h21: Eight weeks, hands-on and supported
 home.commitment.span2: 1
 home.commitment.small1: hour a week
 home.commitment.h31: A light weekly commitment
@@ -192,11 +192,11 @@ home.commitment.li1: One live class every Sunday at {class_time}
 home.commitment.li2: One short project task a week
 home.commitment.li3: Free for every student
 home.commitment.t1: See the 8-week plan
-home.commitment.span3: Small group
-home.commitment.span4: 5–6
-home.commitment.small2: students
+home.commitment.span3: Class size
+home.commitment.span4: 15
+home.commitment.small2: students at most
 home.commitment.h32: Room for every idea
-home.commitment.p2: A group this small means every student is heard and gets help shaping their own problem idea and solution. A second adult joins every class.
+home.commitment.p2: A limited class size means students can be heard and get help shaping their own problem idea and solution. A second adult joins every class.
 home.commitment.li4: Course starts {start_date}
 home.commitment.li5: Family showcase in Week 8
 home.commitment.li6: Spots are limited
@@ -228,7 +228,7 @@ home.who.p4: You’re deep into building, like robots, rovers or circuits, and y
 # --- home / join ---
 home.join.p1: Ready to grow your ROOTS?
 home.join.h21: Join ROOTS Quest
-home.join.p2: A full 8-week project for 5 to 6 students. Leave with your own problem idea and solution.
+home.join.p2: A full 8-week project for up to 15 students. Leave with your own problem idea and solution.
 home.join.a1: Join ROOTS Quest
 home.join.p3: Free · Eight weeks, 60 minutes a week · Starts {start_date}
 
@@ -298,13 +298,13 @@ why.industry.span2: Patagonia — Regenerative Organic Cotton
 why.industry.span3: Singapore — Four National Taps Water System
 why.industry.span4: Microsoft — Regenerative Datacenter Design
 why.industry.span5: United Nations — Regenerative Education Framework
-why.industry.p2: A full 8-week project for 5 to 6 students. Starts {start_date}.
+why.industry.p2: A full 8-week project for up to 15 students. Starts {start_date}.
 why.industry.a1: Join ROOTS Quest
 
 # ================================ PAGE: curriculum ================================
 # --- curriculum / head ---
 curriculum.head.title1: Curriculum — ROOTS Quest
-curriculum.head.description: The ROOTS Quest 8-week curriculum: a different type of engineering and a case study each week, building to each student’s own problem idea and solution.
+curriculum.head.description: The ROOTS Quest 8-week curriculum: robotics and major engineering fields with case studies, then testing and sharing each student’s own problem idea and solution.
 curriculum.head.social-title: Curriculum
 # --- curriculum / page ---
 curriculum.page.a1: Home
@@ -333,8 +333,8 @@ curriculum.page.a23: Contact
 # --- curriculum / top ---
 curriculum.top.span1: Curriculum
 curriculum.top.h11: What students learn, build and take with them
-curriculum.top.p1: A full 8-week project. Each week brings a different type of engineering and a case study, and takes each student’s own problem and solution one step further.
-curriculum.top.span2: A small group of 5 to 6 students
+curriculum.top.p1: A full 8-week project. Six weeks of robotics and major engineering fields, told through case studies, then two weeks to test and share each student’s own solution.
+curriculum.top.span2: Up to 15 students
 curriculum.top.span3: Eight weeks, 60 minutes a week
 curriculum.top.span4: No engineering or science experience needed
 # --- curriculum / weeks ---
@@ -342,75 +342,75 @@ curriculum.weeks.span1: The 8-week plan
 curriculum.weeks.h21: How the course unfolds
 curriculum.weeks.p1: The weeks are connected: what students make in one week is what they start with in the next. They finish with their own problem and solution, shared at a family showcase in Week 8.
 curriculum.weeks.w1_label: Week 1
-curriculum.weeks.w1_title: Notice: human factors engineering
-curriculum.weeks.w1_intro: **What bothers people around me?** Good design starts with noticing. Students turn everyday annoyances into problems worth solving.
+curriculum.weeks.w1_title: Notice: robotics engineering
+curriculum.weeks.w1_intro: **What bothers people around me?** Good design starts with noticing. Students meet the robot basics, sense, think and act, and spot everyday jobs that people find hard or boring.
 curriculum.weeks.w1_head1: Case study
-curriculum.weeks.w1_text1: OXO’s easy-grip peeler. Sam Farber saw that arthritis made an ordinary peeler hard for his wife to use.
+curriculum.weeks.w1_text1: Robot vacuums, which take on a chore many people dislike by sensing walls, furniture and stairs.
 curriculum.weeks.w1_head2: In class
-curriculum.weeks.w1_text2: list annoyances from a normal day and ask who each one affects.
+curriculum.weeks.w1_text2: list annoyances from a normal day and ask which ones a machine could help with.
 curriculum.weeks.w1_head3: Project step
 curriculum.weeks.w1_text3: narrow the list to your top three problems.
 curriculum.weeks.w2_label: Week 2
-curriculum.weeks.w2_title: Map: environmental engineering
+curriculum.weeks.w2_title: Map: civil engineering
 curriculum.weeks.w2_intro: **What is this problem connected to?** Every problem sits inside a system. Students draw causes, effects and loops before jumping to a fix.
 curriculum.weeks.w2_head1: Case study
-curriculum.weeks.w2_text1: Seoul’s Cheonggyecheon stream, where a highway was removed to bring a buried waterway back, though water now has to be pumped in.
+curriculum.weeks.w2_text1: Wildlife overpasses in Banff, bridges covered in plants that help bears, elk and other animals cross the highway safely.
 curriculum.weeks.w2_head2: In class
 curriculum.weeks.w2_text2: map the system around each of your top three problems.
 curriculum.weeks.w2_head3: Project step
 curriculum.weeks.w2_text3: choose your one problem and finish its system map.
 curriculum.weeks.w3_label: Week 3
-curriculum.weeks.w3_title: Listen: civil engineering
-curriculum.weeks.w3_intro: **Who is affected, and what do they need?** Engineers design for real people. Students practise asking open questions and listening closely.
+curriculum.weeks.w3_title: Listen: biomedical engineering
+curriculum.weeks.w3_intro: **Who is affected, and what do they need?** Robotics can help people move and heal. Students practise asking open questions and listening closely.
 curriculum.weeks.w3_head1: Case study
-curriculum.weeks.w3_text1: Curb cuts. Disability activists pushed for ramps in sidewalks, which now also help strollers, carts and bikes.
+curriculum.weeks.w3_text1: Superhero-style bionic arms. Open Bionics makes 3D-printed robotic arms that children can wear, with covers inspired by favourite characters.
 curriculum.weeks.w3_head2: In class
 curriculum.weeks.w3_text2: practise interviewing a classmate about your problem.
 curriculum.weeks.w3_head3: Project step
 curriculum.weeks.w3_text3: interview someone at home and describe who you are designing for.
 curriculum.weeks.w4_label: Week 4
-curriculum.weeks.w4_title: Define: biomedical engineering
-curriculum.weeks.w4_intro: **What exactly must a solution do?** A clear problem is easier to solve. Students turn their map and interview into one sentence and a way to judge success.
+curriculum.weeks.w4_title: Define: aerospace engineering
+curriculum.weeks.w4_intro: **What exactly must a solution do?** Robots can go where people cannot. Students turn their map and interview into one sentence and a way to judge success.
 curriculum.weeks.w4_head1: Case study
-curriculum.weeks.w4_text1: The Embrace infant warmer, designed to keep babies warm in places where incubators were out of reach.
+curriculum.weeks.w4_text1: NASA’s Mars helicopter, Ingenuity, a flying robot with a clear test to pass: take off, hover and land in the very thin air of Mars.
 curriculum.weeks.w4_head2: In class
 curriculum.weeks.w4_text2: combine your map and interview notes into a problem statement.
 curriculum.weeks.w4_head3: Project step
 curriculum.weeks.w4_text3: write three success tests your solution must pass.
 curriculum.weeks.w5_label: Week 5
-curriculum.weeks.w5_title: Imagine: transportation engineering
-curriculum.weeks.w5_intro: **How many ways could we solve it?** The first idea is rarely the best. Students sketch many, including some borrowed from nature.
+curriculum.weeks.w5_title: Imagine: mechanical engineering
+curriculum.weeks.w5_intro: **How many ways could we solve it?** Joints, gears and linkages make robots move. Students sketch many ideas, including some borrowed from nature.
 curriculum.weeks.w5_head1: Case study
-curriculum.weeks.w5_text1: Japan’s bullet train. A nose shaped like a kingfisher’s beak helped cut the boom it made leaving tunnels.
+curriculum.weeks.w5_text1: Four-legged robot dogs, such as Boston Dynamics’ Spot, which walk over stairs and rough ground where wheels get stuck.
 curriculum.weeks.w5_head2: In class
-curriculum.weeks.w5_text2: sketch as many solutions as you can, then borrow one strategy from a living thing.
+curriculum.weeks.w5_text2: sketch as many solutions as you can, including at least one robot with a moving part.
 curriculum.weeks.w5_head3: Project step
 curriculum.weeks.w5_text3: pick one idea using your three success tests.
 curriculum.weeks.w6_label: Week 6
-curriculum.weeks.w6_title: Build: aerospace engineering
-curriculum.weeks.w6_intro: **What is the quickest way to try it?** A rough model teaches more than a perfect drawing. Students build with paper, cardboard and household items.
+curriculum.weeks.w6_title: Build: electrical and software engineering
+curriculum.weeks.w6_intro: **What is the quickest way to try it?** Electronics give a robot its senses and code tells it what to do. Students build a rough model and write its rules in plain words.
 curriculum.weeks.w6_head1: Case study
-curriculum.weeks.w6_text1: The Wright brothers, who built a small wind tunnel to try wing shapes before trusting them in flight.
+curriculum.weeks.w6_text1: RoboCup, where student teams build and program robots that play soccer on their own.
 curriculum.weeks.w6_head2: In class
-curriculum.weeks.w6_text2: build a first model of the most important part of your idea.
+curriculum.weeks.w6_text2: build a cardboard model and mark where any sensors and motors would go.
 curriculum.weeks.w6_head3: Project step
-curriculum.weeks.w6_text3: finish your first prototype and write down what you want to test.
+curriculum.weeks.w6_text3: finish your first prototype and write its rules, such as “if it senses this, then it does that”.
 curriculum.weeks.w7_label: Week 7
-curriculum.weeks.w7_title: Test: structural engineering
+curriculum.weeks.w7_title: Test your prototype
 curriculum.weeks.w7_intro: **What breaks, and who might it harm?** Testing finds what planning misses. Students try each other’s prototypes against their success tests.
-curriculum.weeks.w7_head1: Case study
-curriculum.weeks.w7_text1: London’s Millennium Bridge, which wobbled when it opened and was closed until dampers were added.
-curriculum.weeks.w7_head2: In class
-curriculum.weeks.w7_text2: swap prototypes, test them and give kind, specific feedback.
+curriculum.weeks.w7_head1: In class
+curriculum.weeks.w7_text1: swap prototypes, test them and give kind, specific feedback.
+curriculum.weeks.w7_head2: Look for
+curriculum.weeks.w7_text2: what works, what breaks, and who might be left out or harmed.
 curriculum.weeks.w7_head3: Project step
 curriculum.weeks.w7_text3: improve your prototype and name one honest trade-off.
 curriculum.weeks.w8_label: Week 8
-curriculum.weeks.w8_title: Share: electrical engineering
+curriculum.weeks.w8_title: Share your solution
 curriculum.weeks.w8_intro: **Why does it matter?** A good idea needs to be understood. Students present their problem and solution to families.
-curriculum.weeks.w8_head1: Case study
-curriculum.weeks.w8_text1: William Kamkwamba, who as a teenager in Malawi built a windmill from scrap parts to power his family’s home.
-curriculum.weeks.w8_head2: In class
-curriculum.weeks.w8_text2: give a two-minute pitch of your problem and solution, then answer a question.
+curriculum.weeks.w8_head1: In class
+curriculum.weeks.w8_text1: give a short pitch of your problem and solution, then answer a question.
+curriculum.weeks.w8_head2: Showcase
+curriculum.weeks.w8_text2: families are welcome to see what every student made.
 curriculum.weeks.w8_head3: Project step
 curriculum.weeks.w8_text3: decide what you would try next.
 # --- curriculum / skills ---
@@ -421,8 +421,8 @@ curriculum.skills.span2: Knowledge
 curriculum.skills.h31: Engineering & regenerative thinking
 curriculum.skills.h41: “Less bad” vs. “better than before”
 curriculum.skills.p2: Explain the difference with a real example. This idea is called regenerative design.
-curriculum.skills.h42: Eight types of engineering
-curriculum.skills.p3: How human factors, environmental, civil, biomedical, transportation, aerospace, structural and electrical engineers solve problems, in plain words.
+curriculum.skills.h42: Robotics and major engineering fields
+curriculum.skills.p3: How robotics, civil, biomedical, aerospace, mechanical, electrical and software engineers solve problems, in plain words.
 curriculum.skills.h43: Flows, loops and leverage points
 curriculum.skills.p4: Draw a simple map of a system and name one place where a small change could matter most.
 curriculum.skills.h44: Learning design from nature
@@ -464,7 +464,7 @@ curriculum.faq.span1: Questions
 curriculum.faq.h21: Everything you need to know
 curriculum.faq.p1: Short answers for families, from cost and time to safety.
 curriculum.faq.span2: Who is this course designed for?
-curriculum.faq.p2: Students in Grades 5⁠–⁠8 (ages 10 to 14) in the Calgary area who are curious about how things are made and how they work. No engineering or science experience is needed.
+curriculum.faq.p2: Students in Grades 5⁠–⁠8 (ages 10 to 14) in the Calgary area who are curious about robots and how things work. No engineering, robotics or coding experience is needed.
 curriculum.faq.span3: How much does it cost?
 curriculum.faq.p3: ROOTS Quest is free. No tuition and no fees. We ask families for honest feedback in return.
 curriculum.faq.span4: How long does the course run?
@@ -474,7 +474,7 @@ curriculum.faq.p5: One short task a week, about {homework_minutes} minutes. It f
 curriculum.faq.span6: What does my student need?
 curriculum.faq.p6: A computer with a web browser, a pencil and paper, a way to join Zoom, and household materials such as cardboard and tape for building.
 curriculum.faq.span7: What does a class look like?
-curriculum.faq.p7: Ten minutes of sharing, a short big idea, a case study, time to work on their own project, and a journal entry with the next task.
+curriculum.faq.p7: Sharing, a short big idea, a case study in the first six weeks, time to work on their own project, and a journal entry with the next task.
 curriculum.faq.span8: How is my student kept safe online?
 curriculum.faq.p8: A second adult is in every class and watches the chat. Zoom uses a waiting room and a passcode, and there are no private messages. Recording, photos or sharing student work only happen with written parent permission.
 curriculum.faq.span9: Will students use AI?
@@ -486,7 +486,7 @@ curriculum.faq.p11: Their own personal problem idea and a solution they designed
 # --- curriculum / join-curriculum ---
 curriculum.join-curriculum.p1: Ready when you are
 curriculum.join-curriculum.h21: Give your student a place to ask bigger questions.
-curriculum.join-curriculum.p2: A free, full 8-week project, live for 60 minutes each week, limited to five or six students so every voice has room.
+curriculum.join-curriculum.p2: A free, full 8-week project, live for 60 minutes each week, limited to 15 students.
 curriculum.join-curriculum.a1: Join ROOTS Quest
 curriculum.join-curriculum.p3: Free · Eight weeks, 60 minutes a week · Starts {start_date}
 
@@ -526,7 +526,7 @@ about.top.p1: What the course is, who is building it and what the name stands fo
 # --- about / story ---
 about.story.span1: About us
 about.story.h21: What is ROOTS Quest?
-about.story.p1: ROOTS Quest is a free, 8-week project in engineering for an impact, for students in Grades 5⁠–⁠8.
+about.story.p1: ROOTS Quest is a free, 8-week project in robotics and engineering for an impact, for students in Grades 5⁠–⁠8.
 about.story.p2: Students discover how engineers design things that leave people and places better off, and leave with their own personal problem idea and solution.
 about.story.a1: See the curriculum
 about.story.strong1: Meet ROOTS Quest in one minute
@@ -642,15 +642,15 @@ privacy.policy.p7: If we change how we handle information, we will update this p
 # ================================ PAGE: register ================================
 # --- register / head ---
 register.head.title1: Join ROOTS Quest — Register
-register.head.description: Register for the free ROOTS Quest 8-week project: a small group of 5 to 6 students, 60 minutes a week on Zoom. No engineering or science experience needed.
+register.head.description: Register for the free ROOTS Quest 8-week project: up to 15 students, 60 minutes a week on Zoom. No engineering or science experience needed.
 # --- register / nav ---
 register.nav.t1: ROOTS Quest
 register.nav.a1: ← Back to the site
 # --- register / main ---
 register.main.span1: Free · Grades 5⁠–⁠8 · Live on Zoom
 register.main.h11: Join ROOTS Quest
-register.main.p1: A full 8-week project in engineering for an impact, live on Zoom. Leave with your own problem idea and solution. Tell us a little about you and we’ll be in touch before the course begins.
-register.main.span2: A small group of 5 to 6 students
+register.main.p1: A full 8-week project in robotics and engineering for an impact, live on Zoom. Leave with your own problem idea and solution. Tell us a little about you and we’ll be in touch before the course begins.
+register.main.span2: Up to 15 students
 register.main.span3: Eight weeks, 60 minutes a week
 register.main.span4: No engineering or science experience needed
 register.main.span5: **Course starts** {start_date}
